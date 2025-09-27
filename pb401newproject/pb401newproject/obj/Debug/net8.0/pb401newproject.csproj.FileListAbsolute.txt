@@ -1,0 +1,14 @@
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\bin\Debug\net8.0\pb401newproject.exe
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\bin\Debug\net8.0\pb401newproject.deps.json
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\bin\Debug\net8.0\pb401newproject.runtimeconfig.json
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\bin\Debug\net8.0\pb401newproject.dll
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\bin\Debug\net8.0\pb401newproject.pdb
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.AssemblyInfoInputs.cache
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.AssemblyInfo.cs
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.dll
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\refint\pb401newproject.dll
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.pdb
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\pb401newproject.genruntimeconfig.cache
+C:\Users\hasan\Desktop\pb401newproject\pb401newproject\obj\Debug\net8.0\ref\pb401newproject.dll
